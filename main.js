@@ -4,10 +4,10 @@
 /* ===== DATOS DEL NEGOCIO (edita aquí) ===== */
 const NEGOCIO = {
   nombre: 'Celutronic',
-  whatsapp: '573208183297',            // número desde el que respondió Ronalt el 15-sep-2026 (confirmar que es el de la tienda)
+  whatsapp: '573134308017',            // WhatsApp de Luis: propuesta sin encargo (su decisión)
   mensajes: {
-    general: 'Hola Celutronic, vi su página web y quiero preguntar por un producto.',
-    catalogo: 'Hola Celutronic, vi su página web y quiero pedir un producto del catálogo.',
+    general: 'Hola Luis, vi la propuesta de página web de Celutronic y quiero saber más.',
+    catalogo: 'Hola Luis, vi la propuesta de página web de Celutronic y quiero saber más.',
   },
   catalogo: 'https://celutronic-cucuta.kyte.site/',
   mapa: 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent('Celutronic tecnología repuestos y accesorios, Cúcuta, Norte de Santander'),
